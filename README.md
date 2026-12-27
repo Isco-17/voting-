@@ -277,7 +277,7 @@ storage/app/public/
 | Opeto Isaac  | Voting logic, results, voter UI, Docker/Render deployment |
 
 **Course:** Emerging Web Technologies — BSSE2  
-**Institution:** Uganda Christian University  
+**Institution:** Makerere University  
 
 ---
 
