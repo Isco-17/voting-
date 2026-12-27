@@ -274,6 +274,7 @@ storage/app/public/
 |--------------|---------------------------------------------------|
 | Ojok Erick   | Admin Panel — Elections & Candidates CRUD         |
 | Opoka Eric   | Initial setup, authentication, database schema    |
+| Opeto Isaac  | Voting logic, results, voter UI, Docker/Render deployment |
 
 **Course:** Emerging Web Technologies — BSSE2  
 **Institution:** Uganda Christian University  
